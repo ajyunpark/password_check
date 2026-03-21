@@ -26,8 +26,8 @@ Installation
 
 2. Install dependencies -pip install -r requirements.txt
 
-Structure
-
+## Project Structure
+```
 password_check/
 ├── analyzer.py          # CLI entry point
 ├── app.py               # Streamlit web app
@@ -38,6 +38,7 @@ password_check/
     ├── pool_entropy.py     # Pool entropy calculation
     ├── shannon_entropy.py  # Shannon entropy calculation
     └── valid.py            # Password validation checks
+```
 
 How K-Anonymity Works:
 
