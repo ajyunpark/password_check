@@ -20,12 +20,10 @@ Web App(Streamlit) -  "streamlit run app.py" or "python -m streamlit run app.py"
 
 Installation
 
-1. Clone the repository
-    git clone https://github.com/ajyunpark/password_check.git
-    cd password_check
+1. Clone the repository - git clone https://github.com/ajyunpark/password_check.git
+    - cd password_check
 
-2. Install dependencies
-    pip install -r requirements.txt
+3. Install dependencies -pip install -r requirements.txt
 
 Structure
 
