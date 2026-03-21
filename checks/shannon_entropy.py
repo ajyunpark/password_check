@@ -1,6 +1,5 @@
 import math
 
-password = input("Enter a password: ")
 
 def shannon_calculate(password):
     entropy = 0.0
@@ -19,7 +18,6 @@ def shannon_calculate(password):
     return entropy * -1
 
     
-print(f"Your password has an average entropy of {round(shannon_calculate(password), 3)} bits per character")
 
     
 

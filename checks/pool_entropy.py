@@ -1,9 +1,7 @@
 import math
 import string
 
-entropy = 1.0 
 
-password = input("Enter Password: ")
 def pool_calculate(password):
     lower = False
     upper = False
@@ -27,5 +25,3 @@ def pool_calculate(password):
     if symbol == True: pool = pool + 32
 
     return length * math.log(pool, 2)
-
-print(f"Entropy in bits: {round(pool_calculate(password), 3)} bits")

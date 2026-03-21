@@ -27,10 +27,5 @@ def pwned_check(password):
         
     return 0 #not found in breach
 
-check = input("Enter a password: ")
 
-if(pwned_check(check)) == 0:
-    print("You're password has not been compromised. :)")
 
-else:
-    print(f"You're password has been compromised {pwned_check(check)} times.")
