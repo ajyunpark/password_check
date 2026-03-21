@@ -2,7 +2,7 @@ import math
 
 password = input("Enter a password: ")
 
-def calculate_entropy(password):
+def shannon_calculate(password):
     entropy = 0.0
     length = len(password)
     key_map = {}
@@ -19,7 +19,7 @@ def calculate_entropy(password):
     return entropy * -1
 
     
-print(f"Your password has an average entropy of {round(calculate_entropy(password), 3)} bits per character")
+print(f"Your password has an average entropy of {round(shannon_calculate(password), 3)} bits per character")
 
     
 
